@@ -4,7 +4,7 @@
 
 ![airbnb-dbdiagram]
 
-[airbnb-dbdiagram]: src="https://user-images.githubusercontent.com/92122927/190728217-d2899e04-72b5-46c6-8bd0-0bc1e429828c.png"
+[airbnb-dbdiagram]: <img width="742" alt="airbnb_dbdiagram" src="https://user-images.githubusercontent.com/92122927/190728217-d2899e04-72b5-46c6-8bd0-0bc1e429828c.png">
 
 ## API Documentation
 
