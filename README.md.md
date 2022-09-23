@@ -11,14 +11,14 @@ Live site: https://stay-bnb.herokuapp.com
 * [Redux-Store-State-Shape](https://github.com/jenjenkayi/Airbnb/wiki/Redux-Store-State-Shape)
 
 ### This application was built with: 
-Javascript
-Express
-React
-Redux
-HTML
-CSS
-Sequelize
-PostgresSQL
+* Javascript
+* Express
+* React
+* Redux
+* HTML
+* CSS
+* Sequelize
+* PostgresSQL
 
 ## Features Directions:
 ### Home Page Demo User: 
