@@ -23,3 +23,6 @@ Live site: https://stay-bnb.herokuapp.com
 ## Features Directions:
 ### Home Page Demo User: 
 Without signing up, you can test the features with the "Demo User" button.
+
+<img width="1338" alt="Screen Shot 2022-09-25 at 8 29 29 PM" src="https://user-images.githubusercontent.com/92122927/192188483-e3069439-c40d-4327-9d2f-d72795da3357.png">
+
